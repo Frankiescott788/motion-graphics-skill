@@ -1,0 +1,15 @@
+{
+  "name": "motion-graphics-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "stills": "node make.mjs stills",
+    "page": "node make.mjs page",
+    "video": "node make.mjs video"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.2.8",
+    "esbuild": "0.28.2",
+    "tonette": "0.1.6"
+  }
+}
